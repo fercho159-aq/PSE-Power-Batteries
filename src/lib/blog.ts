@@ -20,6 +20,7 @@ import { articulo as bateriasParaTelecomunicacionesRespaldoEnergia } from "@/con
 import { articulo as bateriasParaEquiposDeEmergencia } from "@/content/blog/baterias-para-equipos-de-emergencia";
 import { articulo as bateriasParaMontacargasElectricos } from "@/content/blog/baterias-para-montacargas-electricos";
 import { articulo as queEsElVoltajeDeUnaBateria } from "@/content/blog/que-es-el-voltaje-de-una-bateria";
+import { articulo as sistemasSolaresAisladosBateriasOffGrid } from "@/content/blog/sistemas-solares-aislados-baterias-off-grid";
 
 export type PreguntaFrecuente = { pregunta: string; respuesta: string };
 
@@ -39,7 +40,7 @@ export type Articulo = {
   preguntas?: PreguntaFrecuente[];
 };
 
-export const ARTICULOS: Articulo[] = [queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
+export const ARTICULOS: Articulo[] = [sistemasSolaresAisladosBateriasOffGrid, queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
   b.fecha.localeCompare(a.fecha)
 );
 
