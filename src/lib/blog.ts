@@ -23,6 +23,7 @@ import { articulo as queEsElVoltajeDeUnaBateria } from "@/content/blog/que-es-el
 import { articulo as sistemasSolaresAisladosBateriasOffGrid } from "@/content/blog/sistemas-solares-aislados-baterias-off-grid";
 import { articulo as bateriasMarinasParaEmbarcaciones } from "@/content/blog/baterias-marinas-para-embarcaciones";
 import { articulo as bateriasParaCentrosDeDatosUps } from "@/content/blog/baterias-para-centros-de-datos-ups";
+import { articulo as bateriasSistemasSolaresAisladosOffGrid } from "@/content/blog/baterias-sistemas-solares-aislados-off-grid";
 
 export type PreguntaFrecuente = { pregunta: string; respuesta: string };
 
@@ -42,7 +43,7 @@ export type Articulo = {
   preguntas?: PreguntaFrecuente[];
 };
 
-export const ARTICULOS: Articulo[] = [bateriasParaCentrosDeDatosUps, bateriasMarinasParaEmbarcaciones, sistemasSolaresAisladosBateriasOffGrid, queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
+export const ARTICULOS: Articulo[] = [bateriasSistemasSolaresAisladosOffGrid, bateriasParaCentrosDeDatosUps, bateriasMarinasParaEmbarcaciones, sistemasSolaresAisladosBateriasOffGrid, queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
   b.fecha.localeCompare(a.fecha)
 );
 
