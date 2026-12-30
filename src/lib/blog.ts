@@ -28,6 +28,7 @@ import { articulo as energiaEolicaYBateriasAlmacenamiento } from "@/content/blog
 import { articulo as bateriasTransporteFerroviarioEnergiaRespaldo } from "@/content/blog/baterias-transporte-ferroviario-energia-respaldo";
 import { articulo as bateriasAgriculturaEnergiaCampo } from "@/content/blog/baterias-agricultura-energia-campo";
 import { articulo as bateriasSistemasHvacRespaldoEnergetico } from "@/content/blog/baterias-sistemas-hvac-respaldo-energetico";
+import { articulo as bateriasParaHerramientasDeConstruccion } from "@/content/blog/baterias-para-herramientas-de-construccion";
 
 export type PreguntaFrecuente = { pregunta: string; respuesta: string };
 
@@ -47,7 +48,7 @@ export type Articulo = {
   preguntas?: PreguntaFrecuente[];
 };
 
-export const ARTICULOS: Articulo[] = [bateriasSistemasHvacRespaldoEnergetico, bateriasAgriculturaEnergiaCampo, bateriasTransporteFerroviarioEnergiaRespaldo, energiaEolicaYBateriasAlmacenamiento, bateriasSistemasSolaresAisladosOffGrid, bateriasParaCentrosDeDatosUps, bateriasMarinasParaEmbarcaciones, sistemasSolaresAisladosBateriasOffGrid, queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
+export const ARTICULOS: Articulo[] = [bateriasParaHerramientasDeConstruccion, bateriasSistemasHvacRespaldoEnergetico, bateriasAgriculturaEnergiaCampo, bateriasTransporteFerroviarioEnergiaRespaldo, energiaEolicaYBateriasAlmacenamiento, bateriasSistemasSolaresAisladosOffGrid, bateriasParaCentrosDeDatosUps, bateriasMarinasParaEmbarcaciones, sistemasSolaresAisladosBateriasOffGrid, queEsElVoltajeDeUnaBateria, bateriasParaMontacargasElectricos, bateriasParaEquiposDeEmergencia, bateriasParaTelecomunicacionesRespaldoEnergia, bateriasParaSistemasDeSeguridad, bateriasParaEquiposMedicos, funcionBateriasSistemaSolar, importanciaSistemaRespaldoEnergia, bateriasDeLitioVentajasAplicaciones, porQueUnaBateriaPierdeCapacidad, marcasDeBateriasSelladas, calcularBateriaParaNoBreak, bateriasDeCicloProfundo, queTipoDeBateriaNecesitaTuEquipo, elegirBateriasAgmRespaldoConfiables, comoProlongarVidaUtilBateria, bateriasSelladasCdmx].sort((a, b) =>
   b.fecha.localeCompare(a.fecha)
 );
 
